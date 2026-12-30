@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="RFID_access_controller_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="RFID_access_controller_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="7fs"></ZoomEndTime>
+      <Cursor1Time time="100000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="150"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="/RFID_access_controller_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/RFID_access_controller_tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/RFID_access_controller_tb/tag_valid" type="logic">
+      <obj_property name="ElementShortName">tag_valid</obj_property>
+      <obj_property name="ObjectShortName">tag_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/RFID_access_controller_tb/tag_id" type="array">
+      <obj_property name="ElementShortName">tag_id[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tag_id[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/RFID_access_controller_tb/unlock" type="logic">
+      <obj_property name="ElementShortName">unlock</obj_property>
+      <obj_property name="ObjectShortName">unlock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/RFID_access_controller_tb/denied" type="logic">
+      <obj_property name="ElementShortName">denied</obj_property>
+      <obj_property name="ObjectShortName">denied</obj_property>
+   </wvobject>
+</wave_config>
